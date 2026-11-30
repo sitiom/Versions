@@ -1,5 +1,5 @@
 {
-    "version": "161.0b5",
+    "version": "162.0b3",
     "description": "Developer builds of Firefox: the popular open source web browser",
     "homepage": "https://www.firefox.com/en-US/channel/desktop/developer",
     "license": "MPL-2.0",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://archive.mozilla.org/pub/devedition/releases/161.0b5/win64/en-US/Firefox%20Setup%20161.0b5.exe#/dl.7z",
-            "hash": "sha512:7ecc5cfd3afa013ac42ef0eca0703e1cdf2fce3abc137300f0d054b36ef206ae5da8da020caa365107d74a20532fa4deaee4416c10ed5d567b8506471c8e020c"
+            "url": "https://archive.mozilla.org/pub/devedition/releases/162.0b3/win64/en-US/Firefox%20Setup%20162.0b3.exe#/dl.7z",
+            "hash": "sha512:69d6ea31704014f566f802026aabac01c2ecc3bd65326b07a55b46a8c4a33a945fc270528de6554da1840ca3dfb0ebb680fa68bde9a98dd0c847d604cd7b06d3"
         },
         "32bit": {
-            "url": "https://archive.mozilla.org/pub/devedition/releases/161.0b5/win32/en-US/Firefox%20Setup%20161.0b5.exe#/dl.7z",
-            "hash": "sha512:71c5140335654322a2e77aef24bd7a3e85795c41e1ff5fe27bb866bcc0931fb6933f2a150d5de6076dcc0092594543e878560a26338ccfee6e05fc9c288d4532"
+            "url": "https://archive.mozilla.org/pub/devedition/releases/162.0b3/win32/en-US/Firefox%20Setup%20162.0b3.exe#/dl.7z",
+            "hash": "sha512:2352484e7cbb4fb58a58eb8a3bec943920eee839f27f4ebd990c11e53c120cf979c22580b216f946aa4267a15dfce78f6908a1855c443158fc5764af7460e17e"
         }
     },
     "extract_dir": "core",
