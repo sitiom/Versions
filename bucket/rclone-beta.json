@@ -1,23 +1,23 @@
 {
-    "version": "1.77.0-beta.10824.10fcd4e69",
+    "version": "1.77.0-beta.10847.13afa4832",
     "description": "Sync files and directories to and from multiple cloud / FTP / HTTP hosters (beta version).",
     "homepage": "https://rclone.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://beta.rclone.org/v1.77.0-beta.10824.10fcd4e69/rclone-v1.77.0-beta.10824.10fcd4e69-windows-amd64.zip",
-            "extract_dir": "rclone-v1.77.0-beta.10824.10fcd4e69-windows-amd64",
-            "hash": "3bb956e7971cea088bc3ba1adb73346169aa9af5574d4e58e3d1aebbf262786e"
+            "url": "https://beta.rclone.org/v1.77.0-beta.10847.13afa4832/rclone-v1.77.0-beta.10847.13afa4832-windows-amd64.zip",
+            "extract_dir": "rclone-v1.77.0-beta.10847.13afa4832-windows-amd64",
+            "hash": "db0a396615f1a95e15363adc1545d5a0d19f43393af26e1858e7d3888f962fd1"
         },
         "32bit": {
-            "url": "https://beta.rclone.org/v1.77.0-beta.10824.10fcd4e69/rclone-v1.77.0-beta.10824.10fcd4e69-windows-386.zip",
-            "extract_dir": "rclone-v1.77.0-beta.10824.10fcd4e69-windows-386",
-            "hash": "24c0d4867c3dbe6a03c41640ebcee83ff825d94effe942379529bfb8398cf5d4"
+            "url": "https://beta.rclone.org/v1.77.0-beta.10847.13afa4832/rclone-v1.77.0-beta.10847.13afa4832-windows-386.zip",
+            "extract_dir": "rclone-v1.77.0-beta.10847.13afa4832-windows-386",
+            "hash": "bdefb8fb7c2f4d4a5daacc2b56e1ec37582cf02dd8d400930059a3ba39daf1aa"
         },
         "arm64": {
-            "url": "https://beta.rclone.org/v1.77.0-beta.10824.10fcd4e69/rclone-v1.77.0-beta.10824.10fcd4e69-windows-arm64.zip",
-            "hash": "2291029681b9048211e385b4ddc092203507f31424abc679b268d755144ce347",
-            "extract_dir": "rclone-v1.77.0-beta.10824.10fcd4e69-windows-arm64"
+            "url": "https://beta.rclone.org/v1.77.0-beta.10847.13afa4832/rclone-v1.77.0-beta.10847.13afa4832-windows-arm64.zip",
+            "hash": "8e53edf39f30d01602c9ddf739090c3400673656735ec7e35ad547f936d245b1",
+            "extract_dir": "rclone-v1.77.0-beta.10847.13afa4832-windows-arm64"
         }
     },
     "bin": [
