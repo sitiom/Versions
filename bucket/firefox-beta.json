@@ -1,5 +1,5 @@
 {
-    "version": "161.0b5",
+    "version": "162.0b3",
     "description": "Beta builds of Firefox: the popular open source web browser.",
     "homepage": "https://www.firefox.com/en-US/channel/desktop/#beta",
     "license": "MPL-2.0",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/releases/161.0b5/win64/en-US/Firefox%20Setup%20161.0b5.exe#/dl.7z",
-            "hash": "sha512:179c0a362e066a9d9800ea863dd03e19444c5a2251ddfbbe9e552c03d9b70b992036c3e36fa562eb26170dec4ac9d16176008763099637ca4841ae2ddd8e3833"
+            "url": "https://archive.mozilla.org/pub/firefox/releases/162.0b3/win64/en-US/Firefox%20Setup%20162.0b3.exe#/dl.7z",
+            "hash": "sha512:ddb4c239d2ce9df32235a403ad012887c8eb2f7310c5060ecb6ac003c35be6c13a4ffd5722aa5c2bdfac5989df540264e761756583bef5e4b40f85a5b89e3916"
         },
         "32bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/releases/161.0b5/win32/en-US/Firefox%20Setup%20161.0b5.exe#/dl.7z",
-            "hash": "sha512:3256952bdc8bfa38cd19d891fb9e9785c72595af5e012ab8032f3721c4ce76b415cdf9a6122adc2a666b53a10278ce096a0053f296a2c5aa2d448dd6029aecbd"
+            "url": "https://archive.mozilla.org/pub/firefox/releases/162.0b3/win32/en-US/Firefox%20Setup%20162.0b3.exe#/dl.7z",
+            "hash": "sha512:370bf2471f6bbd13cb3f54851b8b3297bc7e1288b79172e13a0e178ee4d38705f610bc145d0347334f6783fe1a43bce346faf937791afdd9a95b77dda4b69dd4"
         }
     },
     "extract_dir": "core",
