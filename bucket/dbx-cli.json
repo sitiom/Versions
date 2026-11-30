@@ -1,5 +1,5 @@
 {
-    "version": "0.4.144",
+    "version": "0.4.146",
     "description": "Lightweight, cross-platform database client (CLI)",
     "homepage": "https://dbxio.com/en/docs/cli",
     "license": "Apache-2.0",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@dbx-app/cli-win32-x64/-/cli-win32-x64-0.4.144.tgz",
-            "hash": "sha512:cc39683f2ae026e80f07f664e43e2d2d26e60acab3c376711d79e788a8ed5fc1ce52557c5b36599a7280fb75751e8eea4115fb12c77225f1898ee7c16c8a81c8"
+            "url": "https://registry.npmjs.org/@dbx-app/cli-win32-x64/-/cli-win32-x64-0.4.146.tgz",
+            "hash": "sha512:8816a72d601c9dbe6d7c810eb6dc076ce84eda111eb05619135857de1de1c8886ef1a7447332d90cf356a6fc5641e1857c1d900c23d3125962c380faa9537c35"
         },
         "arm64": {
-            "url": "https://registry.npmjs.org/@dbx-app/cli-win32-arm64/-/cli-win32-arm64-0.4.144.tgz",
-            "hash": "sha512:9950ce33c9a0b1e4a649ffdbe04049d2883e472fd1021ea51244be79289f4cf338d682df32fe8e8f5e954124bb98093e71cc4b50a70aae71b45f180e506ba47a"
+            "url": "https://registry.npmjs.org/@dbx-app/cli-win32-arm64/-/cli-win32-arm64-0.4.146.tgz",
+            "hash": "sha512:9549fd9be4903e5d13f991d00574e7b5ac73a6b15840c9f26949b804320ccf37e0d13cfa55f47d6a41f9cb7c34a96dddd45c63503217d995aa4a48eb4e182959"
         }
     },
     "extract_dir": "package\\bin",
