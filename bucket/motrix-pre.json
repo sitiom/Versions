@@ -1,16 +1,16 @@
 {
-    "version": "2.4.5",
+    "version": "2.4.8",
     "description": "A full-featured download manager (Pre-release).",
     "homepage": "https://motrix.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.5/Motrix-2.4.5-win.zip",
-            "hash": "a6122bf5c5ecc54abaed43ba8b11ebb0a9678935ad3621246136922b60585460"
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix-2.4.8-win.zip",
+            "hash": "1d11413e674aad451f7bdf34308a150a4ac230eeac259d23f4b5850afb8348d6"
         },
         "arm64": {
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.5/Motrix-2.4.5-win-arm64.zip",
-            "hash": "512bc4c1bfc82d1670da0b11098ce728e624d8efc55dcda427dc5bb3d704f204"
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix-2.4.8-win-arm64.zip",
+            "hash": "b033f1ad6f17ba59dd56735ba3a1065436245dc80dcfc6af3acb2fe81fc8ba02"
         }
     },
     "post_install": [
