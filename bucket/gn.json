@@ -1,5 +1,5 @@
 {
-    "version": "z30EVM",
+    "version": "Lvfa-F",
     "description": "GN is a meta-build system that generates build files for Ninja.",
     "homepage": "https://gn.googlesource.com/gn",
     "license": "BSD-3-Clause",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://chrome-infra-packages.appspot.com/dl/gn/gn/windows-amd64/+/z30EVMbe-gIh-0He277VnKTkQVJzBlQqLo5IkJ2m4eoC#/gn-windows-amd64.zip",
-            "hash": "cf7d0454c6defa0221fb41dedbbed59ca4e441527306542a2e8e48909da6e1ea"
+            "url": "https://chrome-infra-packages.appspot.com/dl/gn/gn/windows-amd64/+/Lvfa-F7yVgcux8XGa9rTZK-FlaKfiW4v-4S0FFyQFcUC#/gn-windows-amd64.zip",
+            "hash": "2ef7daf85ef256072ec7c5c66bdad364af8595a29f896e2ffb84b4145c9015c5"
         }
     },
     "bin": "gn.exe",
