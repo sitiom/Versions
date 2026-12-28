@@ -1,16 +1,16 @@
 {
-    "version": "1798398211",
+    "version": "1798484861",
     "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
     "homepage": "https://github.com/OrcaSlicer/OrcaSlicer",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
             "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/nightly-builds/OrcaSlicer_Windows_x64_nightly_portable.zip",
-            "hash": "c572207c510d465cc29ae92f13c11dcd40d336322ca4a10b85d44fed8e306f01"
+            "hash": "845415b6dae6ee6317f80d9345719f9f4b3a484e82b710ca8838f6e3de79cadc"
         },
         "arm64": {
             "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/nightly-builds/OrcaSlicer_Windows_arm64_nightly_portable.zip",
-            "hash": "f40d2aeb8f09ea3366049ebce8ddbdeb0a6b4e2fec90c133e85ff25bd71f602b"
+            "hash": "b3ee6f300fc01cbdeae91d1afa6c7052e2a36490d7a7731f2aa62c5077f971d0"
         }
     },
     "extract_dir": "OrcaSlicer",
